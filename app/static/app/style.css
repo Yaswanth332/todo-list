@@ -1,0 +1,73 @@
+body {
+    background-color: #f0f4f8; /* Light, soft blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Ensure the body takes the full viewport height */
+    margin: 0; /* Remove default margin */
+    font-family: 'Arial', sans-serif; /* Use a clean, modern font */
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff; /* White background for the container */
+    border: 2px solid #4a90e2; /* Soft blue border */
+    border-radius: 15px; /* Rounded corners */
+    width: 900px;
+    padding: 20px; /* Add padding for spacing */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    color: #2c3e50; /* Dark blue-gray for text */
+    font-size: 18px; /* Slightly larger font size */
+}
+
+p {
+    font-weight:300;
+    font-size: 12px; /* Larger font size for paragraphs */
+    color: #34495e; /* Darker blue-gray for emphasis */
+    margin: 10px 0; /* Add spacing around paragraphs */
+}
+.medium{
+    display: flex;;
+}
+
+h3 {
+    display: inline;
+    color: #e74c3c; /* Vibrant red for headings */
+    font-size: 28px; /* Larger font size for headings */
+}
+.low{
+    display: flex;
+    flex-direction: column;
+    border: dotted red 2px;
+
+}
+a {
+    font-size: small;
+    text-decoration: none;
+    border: 2px solid #3498db; /* Soft blue border for links */
+    color: #3498db; /* Soft blue for link text */
+    padding: 10px 20px; /* Add padding to make links look like buttons */
+    border-radius: 5px; /* Rounded corners for links */
+    transition: background-color 0.3s, color 0.3s; /* Smooth hover effect */
+}
+
+a:hover {
+    background-color: #3498db; /* Soft blue background on hover */
+    color: #ffffff; /* White text on hover */
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #e67e22; /* Warm orange border */
+    border-radius: 20px; /* Rounded corners */
+    margin: 20px; /* Add margin for spacing */
+    padding: 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light gray background */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}

@@ -1,0 +1,49 @@
+{% extends "app/base.html" %}
+{% block content %}
+<div class="container ">
+    <h1>TO Do List</h1>
+    <div class="main">
+        <table>
+            <th>
+                <td>Task</td>
+                <td>complete</td>
+            </th>
+        </table>
+    </div>
+    
+    
+    <a href="{%url 'add_task'%}" type="button">add Task</a>
+</div>
+{% endblock content %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="medium">
+    {% for task in apple%}
+            <div class="main">
+                <div class="low">
+                    
+                    <p><b>task name :</b>{{task.title}} </p>
+                    <p><b>created_at : </b> {{task.created_at}}</p>
+                </div>
+                <div class="mid">
+                    
+                {% if not task.completed %}
+                <a href="{%url 'complete_task' task.id%}" >complete</a>
+              {% endif %}
+              <a href="{%url 'delete_task'  task.id %}">delete</a>
+                </div>
+            </div>
+        {% endfor %}
+</div>
